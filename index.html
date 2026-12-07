@@ -45,7 +45,7 @@
           font-family: var(--font-body); font-size: 17px; line-height: 1.6;
         }
         .wrap {
-          max-width: 1040px; margin-inline: auto;
+          max-width: var(--page-max); margin-inline: auto;
           padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));
           padding-right: max(var(--gutter), env(safe-area-inset-right, 0px));
         }
@@ -116,7 +116,7 @@
         .btn:hover { transform: translateY(-1px); }
 
         /* Sections */
-        section { padding-block: 64px; }
+        section { padding-block: 64px; position: relative; overflow-x: clip; }
         section > .wrap { position: relative; z-index: 1; }
         section + section { border-top: 1px solid var(--line); }
         .sec-head { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
@@ -176,6 +176,9 @@
           .hero { padding-block: 32px 48px; }
           .about { grid-template-columns: minmax(0, 1fr); gap: 32px; }
           section { padding-block: 48px; }
+          .mail { gap: 12px 8px; }
+          .mail code { font-size: 0.82rem; padding: 8px 10px; }
+          .mail .btn { padding: 9px 12px; font-size: 0.85rem; }
         }
         @media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
         </style>
@@ -188,7 +191,7 @@
               <a href="#Habilidades" data-en="Skills">Habilidades</a>
               <a href="#Experiencia" data-en="Experience">Experiência</a>
               <a href="#Projetos" data-en="Projects">Projetos</a>
-              <a href="#Educação" data-en="Education">Educação</a>
+              <a href="#Formacao" data-en="Formation">Formação</a>
               <a href="#Contato" data-en="Contact">Contato</a>
             </nav>
             <div class="tools">
@@ -208,7 +211,7 @@
                   <p class="lede" data-en="I'm Vitória, a Systems Analysis and Development student with a technical background in Electronics. I build Power BI dashboards, automate IT processes and study back-end development with Python.">Sou a Vitória, estudante de Análise e Desenvolvimento de Sistemas com base técnica em Eletrônica. Construo painéis em Power BI, automatizo processos de TI e estudo desenvolvimento back-end com Python.</p>
                   <div class="actions">
                     <a class="btn primary" href="https://github.com/VickVaborup" target="_blank" rel="noopener">GitHub</a>
-                    <a class="btn ghost" href="#contato" data-en="Get in touch">Entrar em contato</a>
+                    <a class="btn ghost" href="#Contato" data-en="Get in touch">Entrar em contato</a>
                   </div>
                 </div>
                 <div class="slot-hero">
@@ -359,21 +362,19 @@
           
           <section id="Contato">
             <div class="wrap">
-              <div class="contact">
+              <div class="Contact">
                 <p class="mono" data-en="Contact">Contato</p>
                 <h2 data-en="Have an opportunity or an idea? Let's talk.">Tem uma oportunidade ou uma ideia? Vamos conversar.</h2>
                 <div class="mail">
-                  <div class="mail-row">
-                    <code id="email">lourencovitoriasite<wbr>@gmail.com</code>
-                    <button class="btn primary" id="copy" type="button" data-en="Copy email">Copiar e-mail</button>
-                  </div>
-                   <div class="mail-row">
-                   <code id="linkedin">Vitória Lourenço</code>
-                   <a class="btn primary" href="https://www.linkedin.com/in/vitoria-lourenço-3821b72a5" target="_blank" rel="noopener">LinkedIn</a>
+                  <button class="btn primary" id="copy" type="button" data-en="Copy email">Copiar e-mail</button>
                   </div>
                   <div class="mail-row">
-                   <code id="tel">+55 (31) 98213-6686</code>
-                   <a class="btn primary" href="https://wa.me/5531982136686" target="_blank" rel="noopener">WhatsApp</a>
+                    <code id="linkedin">Vitória Lourenço</code>
+                    <a class="btn primary" href="https://www.linkedin.com/in/vitoria-lourenço-3821b72a5" target="_blank" rel="noopener">LinkedIn</a>
+                  </div>
+                  <div class="mail-row">
+                    <code id="tel">+55 (31) 98213-6686</code>
+                    <a class="btn primary" href="https://wa.me/5531982136686" target="_blank" rel="noopener">WhatsApp</a>
                   </div>
                </div> 
               </div>
